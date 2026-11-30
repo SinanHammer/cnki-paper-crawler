@@ -1,0 +1,6 @@
+# Generated spreadsheet output
+*.xlsx
+
+# Python cache
+__pycache__/
+*.py[cod]
